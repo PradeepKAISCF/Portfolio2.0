@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio — Developer, Designer & Creator. Explore my projects, skills, and experience." />
+  <title>Portfolio | Developer & Creator</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.0.3"></script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/sections.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo">
+        <span class="navbar__logo-bracket">&lt;</span>
+        <span class="navbar__logo-name">Portfolio</span>
+        <span class="navbar__logo-bracket">/&gt;</span>
+      </a>
+      <nav class="navbar__menu" id="nav-menu">
+        <a href="#hero" class="navbar__link active" data-section="hero">Home</a>
+        <a href="#about" class="navbar__link" data-section="about">About</a>
+        <a href="#skills" class="navbar__link" data-section="skills">Skills</a>
+        <a href="#projects" class="navbar__link" data-section="projects">Projects</a>
+        <a href="#experience" class="navbar__link" data-section="experience">Experience</a>
+        <a href="#contact" class="navbar__link" data-section="contact">Contact</a>
+      </nav>
+      <div class="navbar__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <i class="ph ph-sun" id="theme-icon-light"></i>
+          <i class="ph ph-moon" id="theme-icon-dark"></i>
+        </button>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__particles" id="particles"></div>
+    <div class="hero__content">
+      <p class="hero__greeting animate-on-scroll">Hello, I'm</p>
+      <h1 class="hero__name animate-on-scroll" id="hero-name"></h1>
+      <div class="hero__tagline-wrapper animate-on-scroll">
+        <span class="hero__tagline" id="hero-tagline"></span>
+        <span class="hero__cursor">|</span>
+      </div>
+      <p class="hero__bio animate-on-scroll" id="hero-bio"></p>
+      <div class="hero__cta animate-on-scroll">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+      </div>
+      <div class="hero__socials animate-on-scroll" id="hero-socials"></div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="hero__scroll-mouse">
+        <div class="hero__scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="section__container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__title-number">01.</span> About Me
+      </h2>
+      <div class="about__content" id="about-content"></div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="section__container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__title-number">02.</span> Skills & Technologies
+      </h2>
+      <div class="skills__grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="section__container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__title-number">03.</span> Featured Projects
+      </h2>
+      <div class="projects__filters animate-on-scroll" id="project-filters"></div>
+      <div class="projects__grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section experience" id="experience">
+    <div class="section__container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__title-number">04.</span> Experience & Education
+      </h2>
+      <div class="experience__timeline" id="experience-timeline"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="section__container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__title-number">05.</span> Get In Touch
+      </h2>
+      <div class="contact__content" id="contact-content"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__container">
+      <p class="footer__text">Designed & Built with <span class="footer__heart">&hearts;</span></p>
+      <p class="footer__copyright">&copy; 2026 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- App Script -->
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

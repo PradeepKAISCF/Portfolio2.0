@@ -1,0 +1,115 @@
+/* ============================================================
+   DESIGN TOKENS — CSS Custom Properties
+   Edit these to change the global look & feel.
+   ============================================================ */
+
+:root {
+  /* ── Typography ─────────────────────────── */
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Fira Code', 'Cascadia Code', monospace;
+
+  /* ── Spacing scale ─────────────────────── */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* ── Border radius ─────────────────────── */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* ── Transitions ───────────────────────── */
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 500ms ease;
+
+  /* ── Container ─────────────────────────── */
+  --container-max: 1200px;
+  --container-padding: 1.5rem;
+
+  /* ── Navbar ────────────────────────────── */
+  --navbar-height: 72px;
+}
+
+/* ============================================================
+   DARK THEME (default)
+   ============================================================ */
+[data-theme='dark'] {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-tertiary: #1a1a28;
+  --bg-card: rgba(20, 20, 35, 0.7);
+  --bg-card-hover: rgba(30, 30, 50, 0.85);
+  --bg-glass: rgba(15, 15, 30, 0.6);
+
+  --text-primary: #e8e8f0;
+  --text-secondary: #a0a0b8;
+  --text-tertiary: #6a6a82;
+  --text-heading: #f0f0ff;
+
+  --accent: #7c5cfc;
+  --accent-hover: #9b7eff;
+  --accent-glow: rgba(124, 92, 252, 0.3);
+  --accent-subtle: rgba(124, 92, 252, 0.1);
+
+  --gradient-primary: linear-gradient(135deg, #7c5cfc 0%, #00d4ff 50%, #7c5cfc 100%);
+  --gradient-card: linear-gradient(145deg, rgba(124, 92, 252, 0.08), rgba(0, 212, 255, 0.04));
+  --gradient-hero: radial-gradient(ellipse at 20% 50%, rgba(124, 92, 252, 0.12) 0%, transparent 60%),
+                   radial-gradient(ellipse at 80% 50%, rgba(0, 212, 255, 0.08) 0%, transparent 60%);
+
+  --border-color: rgba(124, 92, 252, 0.15);
+  --border-hover: rgba(124, 92, 252, 0.35);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 30px rgba(124, 92, 252, 0.2);
+
+  --scrollbar-track: #12121a;
+  --scrollbar-thumb: #2a2a3f;
+}
+
+/* ============================================================
+   LIGHT THEME
+   ============================================================ */
+[data-theme='light'] {
+  --bg-primary: #f8f9fc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #eef0f5;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --bg-glass: rgba(255, 255, 255, 0.6);
+
+  --text-primary: #1a1a2e;
+  --text-secondary: #4a4a6a;
+  --text-tertiary: #8888a8;
+  --text-heading: #0d0d1a;
+
+  --accent: #6341e0;
+  --accent-hover: #5030c8;
+  --accent-glow: rgba(99, 65, 224, 0.25);
+  --accent-subtle: rgba(99, 65, 224, 0.08);
+
+  --gradient-primary: linear-gradient(135deg, #6341e0 0%, #00a8d6 50%, #6341e0 100%);
+  --gradient-card: linear-gradient(145deg, rgba(99, 65, 224, 0.06), rgba(0, 168, 214, 0.03));
+  --gradient-hero: radial-gradient(ellipse at 20% 50%, rgba(99, 65, 224, 0.08) 0%, transparent 60%),
+                   radial-gradient(ellipse at 80% 50%, rgba(0, 168, 214, 0.06) 0%, transparent 60%);
+
+  --border-color: rgba(99, 65, 224, 0.12);
+  --border-hover: rgba(99, 65, 224, 0.3);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 30px rgba(99, 65, 224, 0.12);
+
+  --scrollbar-track: #eef0f5;
+  --scrollbar-thumb: #c8c8da;
+}
